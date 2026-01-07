@@ -1,2 +1,2 @@
-# hello-world
-This repository is for practicing the GitHub Flow.
+# A bit about myself
+My name is Samuel Taiwo. I like food.
